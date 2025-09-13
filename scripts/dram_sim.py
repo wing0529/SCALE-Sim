@@ -250,6 +250,8 @@ if __name__ == "__main__":
     layers_path = []
     if not os.listdir(resultsPath+topology):
         assert "Generate DRAM demand transactions before running Ramulator"
+    else:
+        assert "running Ramulator"
     filepath = resultsPath+topology+'/'+run+'/'
     for file in os.listdir(filepath):
         if file.startswith('layer') and os.path.isdir(filepath+file):

@@ -1,0 +1,308 @@
+====================================================
+******************* SCALE SIM **********************
+====================================================
+Array Size: 	256x256
+SRAM IFMAP (kB): 	6144
+SRAM Filter (kB): 	6144
+SRAM OFMAP (kB): 	2048
+Dataflow: 	Output Stationary
+topology file path: 	topologies/ispass25_models/resnet18.csv
+layout file path: 	./layouts/conv_nets/test.csv
+Bandwidth: 	10
+Working in USE USER BANDWIDTH mode.
+====================================================
+
+Running Layer 0
+Total cycles: 289608
+Compute cycles: 31535
+Stall cycles: 0
+Overall utilization: 5.51%
+Mapping efficiency: 24.62%
+Average IFMAP SRAM BW: 56.404 words/cycle
+Average Filter SRAM BW: 14.320 words/cycle
+Average OFMAP SRAM BW: 25.336 words/cycle
+Average IFMAP DRAM BW: 10.000 words/cycle
+Average Filter DRAM BW: 10.000 words/cycle
+Average OFMAP DRAM BW: 10.000 words/cycle
+Saving traces: Done!
+
+Running Layer 1
+Total cycles: 208641
+Compute cycles: 13031
+Stall cycles: 0
+Overall utilization: 12.59%
+Mapping efficiency: 23.73%
+Average IFMAP SRAM BW: 128.894 words/cycle
+Average Filter SRAM BW: 33.947 words/cycle
+Average OFMAP SRAM BW: 14.793 words/cycle
+Average IFMAP DRAM BW: 10.000 words/cycle
+Average Filter DRAM BW: 10.000 words/cycle
+Average OFMAP DRAM BW: 10.000 words/cycle
+Saving traces: Done!
+
+Running Layer 2
+Total cycles: 208641
+Compute cycles: 13031
+Stall cycles: 0
+Overall utilization: 12.59%
+Mapping efficiency: 23.73%
+Average IFMAP SRAM BW: 128.894 words/cycle
+Average Filter SRAM BW: 33.947 words/cycle
+Average OFMAP SRAM BW: 14.793 words/cycle
+Average IFMAP DRAM BW: 10.000 words/cycle
+Average Filter DRAM BW: 10.000 words/cycle
+Average OFMAP DRAM BW: 10.000 words/cycle
+Saving traces: Done!
+
+Running Layer 3
+Total cycles: 208641
+Compute cycles: 13031
+Stall cycles: 0
+Overall utilization: 12.59%
+Mapping efficiency: 23.73%
+Average IFMAP SRAM BW: 128.894 words/cycle
+Average Filter SRAM BW: 33.947 words/cycle
+Average OFMAP SRAM BW: 14.793 words/cycle
+Average IFMAP DRAM BW: 10.000 words/cycle
+Average Filter DRAM BW: 10.000 words/cycle
+Average OFMAP DRAM BW: 10.000 words/cycle
+Saving traces: Done!
+
+Running Layer 4
+Total cycles: 208641
+Compute cycles: 13031
+Stall cycles: 0
+Overall utilization: 12.59%
+Mapping efficiency: 23.73%
+Average IFMAP SRAM BW: 128.894 words/cycle
+Average Filter SRAM BW: 33.947 words/cycle
+Average OFMAP SRAM BW: 14.793 words/cycle
+Average IFMAP DRAM BW: 10.000 words/cycle
+Average Filter DRAM BW: 10.000 words/cycle
+Average OFMAP DRAM BW: 10.000 words/cycle
+Saving traces: Done!
+
+Running Layer 5
+Total cycles: 73361
+Compute cycles: 4343
+Stall cycles: 0
+Overall utilization: 20.31%
+Mapping efficiency: 38.28%
+Average IFMAP SRAM BW: 103.980 words/cycle
+Average Filter SRAM BW: 67.905 words/cycle
+Average OFMAP SRAM BW: 23.578 words/cycle
+Average IFMAP DRAM BW: 10.000 words/cycle
+Average Filter DRAM BW: 10.000 words/cycle
+Average OFMAP DRAM BW: 9.999 words/cycle
+Saving traces: Done!
+
+Running Layer 6
+Total cycles: 102111
+Compute cycles: 4985
+Stall cycles: 0
+Overall utilization: 30.51%
+Mapping efficiency: 44.01%
+Average IFMAP SRAM BW: 156.219 words/cycle
+Average Filter SRAM BW: 88.740 words/cycle
+Average OFMAP SRAM BW: 17.666 words/cycle
+Average IFMAP DRAM BW: 10.000 words/cycle
+Average Filter DRAM BW: 10.000 words/cycle
+Average OFMAP DRAM BW: 10.000 words/cycle
+Saving traces: Done!
+
+Running Layer 7
+Total cycles: 19613
+Compute cycles: 2295
+Stall cycles: 0
+Overall utilization: 4.58%
+Mapping efficiency: 41.06%
+Average IFMAP SRAM BW: 23.453 words/cycle
+Average Filter SRAM BW: 14.278 words/cycle
+Average OFMAP SRAM BW: 47.798 words/cycle
+Average IFMAP DRAM BW: 10.000 words/cycle
+Average Filter DRAM BW: 10.000 words/cycle
+Average OFMAP DRAM BW: 10.000 words/cycle
+Saving traces: Done!
+
+Running Layer 8
+Total cycles: 102111
+Compute cycles: 4985
+Stall cycles: 0
+Overall utilization: 30.51%
+Mapping efficiency: 44.01%
+Average IFMAP SRAM BW: 156.219 words/cycle
+Average Filter SRAM BW: 88.740 words/cycle
+Average OFMAP SRAM BW: 17.666 words/cycle
+Average IFMAP DRAM BW: 10.000 words/cycle
+Average Filter DRAM BW: 10.000 words/cycle
+Average OFMAP DRAM BW: 10.000 words/cycle
+Saving traces: Done!
+
+Running Layer 9
+Total cycles: 102111
+Compute cycles: 4985
+Stall cycles: 0
+Overall utilization: 30.51%
+Mapping efficiency: 44.01%
+Average IFMAP SRAM BW: 156.219 words/cycle
+Average Filter SRAM BW: 88.740 words/cycle
+Average OFMAP SRAM BW: 17.666 words/cycle
+Average IFMAP DRAM BW: 10.000 words/cycle
+Average Filter DRAM BW: 10.000 words/cycle
+Average OFMAP DRAM BW: 10.000 words/cycle
+Saving traces: Done!
+
+Running Layer 10
+Total cycles: 36170
+Compute cycles: 1661
+Stall cycles: 0
+Overall utilization: 53.10%
+Mapping efficiency: 76.56%
+Average IFMAP SRAM BW: 135.937 words/cycle
+Average Filter SRAM BW: 177.551 words/cycle
+Average OFMAP SRAM BW: 30.517 words/cycle
+Average IFMAP DRAM BW: 10.000 words/cycle
+Average Filter DRAM BW: 10.000 words/cycle
+Average OFMAP DRAM BW: 9.999 words/cycle
+Saving traces: Done!
+
+Running Layer 11
+Total cycles: 65482
+Compute cycles: 2813
+Stall cycles: 0
+Overall utilization: 46.07%
+Mapping efficiency: 56.25%
+Average IFMAP SRAM BW: 117.944 words/cycle
+Average Filter SRAM BW: 209.678 words/cycle
+Average OFMAP SRAM BW: 13.287 words/cycle
+Average IFMAP DRAM BW: 10.000 words/cycle
+Average Filter DRAM BW: 10.000 words/cycle
+Average OFMAP DRAM BW: 9.998 words/cycle
+Saving traces: Done!
+
+Running Layer 12
+Total cycles: 9673
+Compute cycles: 637
+Stall cycles: 0
+Overall utilization: 17.66%
+Mapping efficiency: 87.89%
+Average IFMAP SRAM BW: 45.212 words/cycle
+Average Filter SRAM BW: 51.441 words/cycle
+Average OFMAP SRAM BW: 91.228 words/cycle
+Average IFMAP DRAM BW: 10.000 words/cycle
+Average Filter DRAM BW: 10.000 words/cycle
+Average OFMAP DRAM BW: 10.000 words/cycle
+Saving traces: Done!
+
+Running Layer 13
+Total cycles: 65482
+Compute cycles: 2813
+Stall cycles: 0
+Overall utilization: 46.07%
+Mapping efficiency: 56.25%
+Average IFMAP SRAM BW: 117.944 words/cycle
+Average Filter SRAM BW: 209.678 words/cycle
+Average OFMAP SRAM BW: 13.287 words/cycle
+Average IFMAP DRAM BW: 10.000 words/cycle
+Average Filter DRAM BW: 10.000 words/cycle
+Average OFMAP DRAM BW: 9.998 words/cycle
+Saving traces: Done!
+
+Running Layer 14
+Total cycles: 65482
+Compute cycles: 2813
+Stall cycles: 0
+Overall utilization: 46.07%
+Mapping efficiency: 56.25%
+Average IFMAP SRAM BW: 117.944 words/cycle
+Average Filter SRAM BW: 209.678 words/cycle
+Average OFMAP SRAM BW: 13.287 words/cycle
+Average IFMAP DRAM BW: 10.000 words/cycle
+Average Filter DRAM BW: 10.000 words/cycle
+Average OFMAP DRAM BW: 9.998 words/cycle
+Saving traces: Done!
+
+Running Layer 15
+Total cycles: 126100
+Compute cycles: 5627
+Stall cycles: 0
+Overall utilization: 15.67%
+Mapping efficiency: 19.14%
+Average IFMAP SRAM BW: 40.127 words/cycle
+Average Filter SRAM BW: 209.641 words/cycle
+Average OFMAP SRAM BW: 4.640 words/cycle
+Average IFMAP DRAM BW: 10.000 words/cycle
+Average Filter DRAM BW: 10.000 words/cycle
+Average OFMAP DRAM BW: 9.999 words/cycle
+Saving traces: Done!
+
+Running Layer 16
+Total cycles: 247444
+Compute cycles: 10235
+Stall cycles: 0
+Overall utilization: 8.79%
+Mapping efficiency: 9.77%
+Average IFMAP SRAM BW: 22.511 words/cycle
+Average Filter SRAM BW: 230.513 words/cycle
+Average OFMAP SRAM BW: 1.351 words/cycle
+Average IFMAP DRAM BW: 10.000 words/cycle
+Average Filter DRAM BW: 10.000 words/cycle
+Average OFMAP DRAM BW: 10.000 words/cycle
+Saving traces: Done!
+
+Running Layer 17
+Total cycles: 17915
+Compute cycles: 1531
+Stall cycles: 0
+Overall utilization: 8.36%
+Mapping efficiency: 25.00%
+Average IFMAP SRAM BW: 21.403 words/cycle
+Average Filter SRAM BW: 85.612 words/cycle
+Average OFMAP SRAM BW: 22.072 words/cycle
+Average IFMAP DRAM BW: 10.000 words/cycle
+Average Filter DRAM BW: 10.000 words/cycle
+Average OFMAP DRAM BW: 9.999 words/cycle
+Saving traces: Done!
+
+Running Layer 18
+Total cycles: 247444
+Compute cycles: 10235
+Stall cycles: 0
+Overall utilization: 8.79%
+Mapping efficiency: 9.77%
+Average IFMAP SRAM BW: 22.511 words/cycle
+Average Filter SRAM BW: 230.513 words/cycle
+Average OFMAP SRAM BW: 1.351 words/cycle
+Average IFMAP DRAM BW: 10.000 words/cycle
+Average Filter DRAM BW: 10.000 words/cycle
+Average OFMAP DRAM BW: 10.000 words/cycle
+Saving traces: Done!
+
+Running Layer 19
+Total cycles: 247444
+Compute cycles: 10235
+Stall cycles: 0
+Overall utilization: 8.79%
+Mapping efficiency: 9.77%
+Average IFMAP SRAM BW: 22.511 words/cycle
+Average Filter SRAM BW: 230.513 words/cycle
+Average OFMAP SRAM BW: 1.351 words/cycle
+Average IFMAP DRAM BW: 10.000 words/cycle
+Average Filter DRAM BW: 10.000 words/cycle
+Average OFMAP DRAM BW: 10.000 words/cycle
+Saving traces: Done!
+
+Running Layer 20
+Total cycles: 56615
+Compute cycles: 4087
+Stall cycles: 0
+Overall utilization: 0.19%
+Mapping efficiency: 0.38%
+Average IFMAP SRAM BW: 0.501 words/cycle
+Average Filter SRAM BW: 125.275 words/cycle
+Average OFMAP SRAM BW: 0.746 words/cycle
+Average IFMAP DRAM BW: 10.000 words/cycle
+Average Filter DRAM BW: 10.000 words/cycle
+Average OFMAP DRAM BW: 10.000 words/cycle
+Saving traces: Done!
+************ SCALE SIM Run Complete ****************

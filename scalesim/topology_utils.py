@@ -147,6 +147,12 @@ class topologies(object):
                     elems.append("1:1")
                 sparsity_ratio = elems.pop().strip().split(':')
                 elems.append(sparsity_ratio[0])
+                
+                #dd default value if sparsity value is only one given
+                if len(sparsity_ratio) < 2:
+                    sparsity_ratio += [0] * (2 - len(sparsity_ratio))
+
+                # ...existing code...
                 elems.append(sparsity_ratio[1])
 
                 # depth-wise convolution
