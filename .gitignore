@@ -26,3 +26,7 @@ result_parser.py
 test*
 configs_test
 benchmark_resultsresults/
+
+results/**.csv
+results/**.trace
+results/**.txt
