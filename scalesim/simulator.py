@@ -69,24 +69,29 @@ class simulator:
         to create the report files. If save_trace flag is set, then layer wise traces are saved as
         well.
         """
+        print("simulator.run() 진입")
         assert self.params_set_flag, 'Simulator parameters are not set'
 
         # 1. Create the layer runners for each layer
+        print("num_layers:", self.num_layers)
         for i in range(self.num_layers):
+            print(f'simulator.run() 주요 단계0 - Layer {i} 객체 생성 시작')
             this_layer_sim = layer_sim()
+            print(f"Layer {i} - set_params 진입")
             this_layer_sim.set_params(layer_id=i,
                                  config_obj=self.conf,
                                  topology_obj=self.topo,
                                  layout_obj=self.layout,
                                  verbose=self.verbose)
-
+            print(f"Layer {i} - set_params 완료")
             self.single_layer_sim_object_list.append(this_layer_sim)
 
+        print("simulator.run() 주요 단계1")
         if not os.path.isdir(self.top_path):
             os.mkdir(self.top_path)
 
         report_path = self.top_path + '/' + self.conf.get_run_name()
-
+        print("simulator.run() 주요 단계2")
         if not os.path.isdir(report_path):
             os.mkdir(report_path)
 

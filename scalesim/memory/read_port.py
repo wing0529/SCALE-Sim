@@ -17,7 +17,7 @@ class read_port:
         self.latency = 1
         self.ramulator_trace = False
         self.latency_matrix = []
-        self.bw = 10
+        self.bw = 10 # bandwidth 
         self.request_queue_size = 100
         self.request_queue_status = 0
         self.stall_cycles = 0

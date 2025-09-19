@@ -15,6 +15,8 @@ from scalesim.memory.read_buffer_estimate_bw import ReadBufferEstimateBw as rdbu
 from scalesim.memory.read_port import read_port as rdport
 from scalesim.memory.write_buffer import write_buffer as wrbuf
 from scalesim.memory.write_port import write_port as wrport
+from scalesim.coalescer import Coalescer
+
 
 class double_buffered_scratchpad:
     """
@@ -78,6 +80,11 @@ class double_buffered_scratchpad:
         self.using_ifmap_custom_layout = False
         self.using_filter_custom_layout = False
 
+        # Callback function to merge secure + unsecure DRAM data into FP16 before compute
+        self.coalescer = Coalescer(secure_bits=8)
+        self.merge_bits_before_compute = self.coalescer.merge_bits_before_compute
+        self.separate_bits_after_compute = self.coalescer.separate_bits_after_compute
+
     #
     def set_params(self,
                    layer_id=0,
@@ -89,8 +96,7 @@ class double_buffered_scratchpad:
                    ifmap_backing_buf_bw=1, filter_backing_buf_bw=1, ofmap_backing_buf_bw=1,
                    ifmap_sram_bank_num=1, ifmap_sram_bank_port=2, filter_sram_bank_num=1, filter_sram_bank_port=2,
                    using_ifmap_custom_layout=False, using_filter_custom_layout=False,
-                   config=cfg(), topo=topo()
-                   ):
+                   config=cfg(), topo=topo(), merge_bits_before_compute=None,separate_bits_after_compute=None):
 
         """
         Method to set the double buffered memory simulation parameters for housekeeping.
@@ -169,6 +175,13 @@ class double_buffered_scratchpad:
         self.using_ifmap_custom_layout = using_ifmap_custom_layout  
         self.using_filter_custom_layout = using_filter_custom_layout  
         self.params_valid_flag = True
+
+        if merge_bits_before_compute is not None:
+            self.merge_bits_before_compute = merge_bits_before_compute
+        if separate_bits_after_compute is not None:
+            self.separate_bits_after_compute = separate_bits_after_compute
+        
+        
 
 
     #
@@ -266,6 +279,21 @@ class double_buffered_scratchpad:
             filter_cycle_out = \
                 self.filter_buf.service_reads(incoming_requests_arr_np=filter_demand_line,
                                               incoming_cycles_arr=cycle_arr)
+            
+
+            ##### narae kim #####
+            # IFMAP/Filter Request Addresses Determined
+            # Read from secured + unsecured DRAM and merge into → FP16
+            if self.merge_bits_before_compute is not None:
+                try:
+                    self.merge_bits_before_compute(
+                        cycle=int(cycle_arr[0][0]),                # standard cycle
+                        ifmap_addrs=ifmap_demand_line.copy(),      # shape: (1, P)
+                        filter_addrs=filter_demand_line.copy()     # shape: (1, Q)
+                    )
+                except Exception:
+                    pass
+            
             filter_serviced_cycles += [filter_cycle_out[0]]
             filter_stalls = filter_cycle_out[0] - cycle_arr[0] - filter_hit_latency
 
@@ -273,6 +301,19 @@ class double_buffered_scratchpad:
             ofmap_cycle_out = \
                 self.ofmap_buf.service_writes(incoming_requests_arr_np=ofmap_demand_line,
                                               incoming_cycles_arr_np=cycle_arr)
+            
+            ##### narae kim #####
+            ## separate_bits_after_compute##
+            if self.separate_bits_after_compute is not None:
+                try:
+                    self.separate_bits_after_compute(
+                        cycle=int(ofmap_cycle_out[0][0]),          # standard cycle
+                        ofmap_addrs=ofmap_demand_line.copy(),      # shape: (1, R)
+                        ofmap_values_u16=None                      # shape: (1, R) or None
+                    )
+                except Exception:
+                    pass
+
             ofmap_serviced_cycles += [ofmap_cycle_out[0]]
             ofmap_stalls = ofmap_cycle_out[0] - cycle_arr[0]
 

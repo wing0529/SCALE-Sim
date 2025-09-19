@@ -17,6 +17,7 @@ from scalesim.compute.systolic_compute_ws import systolic_compute_ws
 from scalesim.compute.systolic_compute_is import systolic_compute_is
 from scalesim.memory.double_buffered_scratchpad_mem import double_buffered_scratchpad as mem_dbsp
 
+
 class single_layer_sim:
     """
     Class which runs the simulation for a single layer and generates report data
@@ -102,10 +103,14 @@ class single_layer_sim:
         self.using_ifmap_custom_layout = True
         self.using_filter_custom_layout = True
 
+        self.merge_bits_before_compute=None
+        self.separate_bits_after_compute=None
+
     def set_params(self,
                    layer_id=0,
                    config_obj=cfg(), topology_obj=topo(), layout_obj=layout(),
-                   verbose=True):
+                   verbose=True,merge_bits_before_compute=None, separate_bits_after_compute=None):
+                   
         """
         Method to set the run parameters for housekeeping.
         """
@@ -144,6 +149,8 @@ class single_layer_sim:
             self.topo.get_layer_sparsity_ratio(self.layer_id)
 
         self.params_set_flag = True
+        self.merge_bits_before_compute = merge_bits_before_compute
+        self.separate_bits_after_compute = separate_bits_after_compute
 
     # This communicates that the memory is being managed externally
     # And the class will not interfere with setting it up
@@ -283,6 +290,7 @@ class single_layer_sim:
                     config=self.config,
                     topo=self.topo
             )
+            
 
         # 2.2 Install the prefetch matrices to the read buffers to finish setup
         if self.config.use_user_dram_bandwidth() :
